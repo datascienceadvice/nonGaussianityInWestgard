@@ -360,7 +360,7 @@ t1_formats = {
 write_sheet(
     wb,
     "Table 1",
-    "Table 1. Single-rule 1_3s false-rejection rates (n = 20) and Qn efficiency under normality across Gaussian and skewed Pearson distributions",
+    "Table 1. Single-rule 1_3s false-rejection rates (n = 20) and finite-sample Qn efficiency under normality across Gaussian and skewed Pearson distributions",
     t1_headers,
     t1_values,
     [18, 36, 13, 17, 12, 34],

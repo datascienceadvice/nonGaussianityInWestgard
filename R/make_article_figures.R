@@ -183,7 +183,7 @@ df_f1b <- est_raw %>%
   transmute(
     Distribution = recode(
       distribution,
-      normal = "Normal (0, 1)",
+      normal = "Normal (0, 0)",
       pearson_s1.0_k3.0 = "Pearson (1, 3)"
     ),
     n = factor(paste0("n = ", n), levels = c("n = 20", "n = 100")),
