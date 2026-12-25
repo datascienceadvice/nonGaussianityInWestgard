@@ -7,8 +7,9 @@
 ## Состав
 
 - `lean/` — Lean 4.37.1 + Mathlib v4.37.1. В `Westgard/Basic.lean` — правила и их аффинная инвариантность; `FiniteSample.lean` — разложение MSE; `Inflation.lean` — абстрактная лемма Йенсена; `Bound.lean` — граница Кантелли/Чебышёва и plug-in сравнение.
-- `R/` — генераторы распределений, оценки Phase I, правила, таблицы, симуляция нулевой сетки и потоковая серия Phase II.
-- `results/` — таблицы, рисунки, RDS-массивы и `sessionInfo`.
+- `R/` — генераторы распределений, оценки Phase I, правила, таблицы, симуляция нулевой сетки, потоковая серия Phase II, а также `article_data.R` и `make_article_figures.R` для ассетов статьи.
+- `results/` — результаты этапов 1–3; `results/article/` — общие данные, рисунки и Excel-таблицы статьи.
+- `scripts/` — экспорт таблиц статьи в XLSX (`make_article_tables_xlsx.py`).
 - `plan.txt` — исходный дизайн.
 
 ## Lean без Visual Studio
@@ -168,6 +169,26 @@ $env:WG_STEP3_N = '2'; & $r R\step3_skew_bootstrap.R
 ```
 
 Этап 3 использует архитектуру из `plan_step3.txt`: `R_4s` только межуровневый при `N=2`; для `N=1` правила `R_4s` нет. Поэтому этап 3 не сравнивается напрямую с этапом 2, где для `N=1` применялся внутриуровневый `R_4s`. Рабочий протокол по результатам: `12_xbar` при `n < 50` (кроме `n=20, N=1`, где на строгой цели 0.90% нужен `14_xbar`), `10_xbar` при `n >= 50`, пороги масштабируются множителем `lambda`, найденным union-калибровкой; для `N=2` добавляется межуровневый `R_4s`. Финальная строгая поправка для КДЛ — [union_recommended_B5000.csv](results/step3/tables/union_recommended_B5000.csv) (`B=5000`, запас 0.90%/1.80%, точные 95% ДИ). Детали, ограничения и отрицательный результат по чистому случайному сдвигу — в [REPORT_STEP3.md](REPORT_STEP3.md).
+
+### Ассеты статьи
+
+Все материалы статьи собраны в `results/article/`:
+
+- `data/` — общий снимок данных для рисунков и таблиц; собран `R/article_data.R` из результатов этапов 2–3. Состав и источники — в `data/manifest.csv`.
+- `figures/` — Figure 1–3 и Graphical Abstract; собираются `R/make_article_figures.R` из `data/`.
+- `tables/imrad_tables.xlsx` — Table 1–4 на отдельных листах; собирается `scripts/make_article_tables_xlsx.py` из тех же `data/`.
+
+Полный порядок пересборки:
+
+```powershell
+$r = 'D:\R\R-4.3.1\bin\Rscript.exe'
+$py = 'C:\Users\Angel\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe'
+& $r R\article_data.R
+& $r R\make_article_figures.R
+& $py scripts\make_article_tables_xlsx.py
+```
+
+Для табличного экспорта нужен Python с `openpyxl`. Figure 2 в статье состоит только из панели атрибуции; Table 1 использует `Qn efficiency` для нормы вместо `E[σ̂/σ]`.
 
 ## Определения и отличия от исходного наброска
 
