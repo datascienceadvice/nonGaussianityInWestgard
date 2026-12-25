@@ -174,7 +174,7 @@ $env:WG_STEP3_N = '2'; & $r R\step3_skew_bootstrap.R
 
 Все материалы статьи собраны в `results/article/`:
 
-- `data/` — общий снимок данных для рисунков и таблиц; собран `R/article_data.R` из результатов этапов 2–3. Состав и источники — в `data/manifest.csv`.
+- `data/` — общий снимок данных для рисунков и таблиц; собран `R/article_data.R` из результатов этапов 1–3. Состав и источники — в `data/manifest.csv`.
 - `figures/` — Figure 1–3 и Graphical Abstract; собираются `R/make_article_figures.R` из `data/`.
 - `tables/imrad_tables.xlsx` — Table 1–4 на отдельных листах; собирается `scripts/make_article_tables_xlsx.py` из тех же `data/`.
 
