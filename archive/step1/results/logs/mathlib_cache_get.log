@@ -1,0 +1,10 @@
+Warning: curl 7.55 is too old for parallel cache downloads, so files download one at a time. Install curl 7.84 or later.
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 9211 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Retrying 2 failed download(s)
+Attempting to download 2 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Decompressed 0 file(s)
+Decompressing 9210 file(s) (1 already decompressed)
+Decompressed in 520154 ms
+Completed successfully!

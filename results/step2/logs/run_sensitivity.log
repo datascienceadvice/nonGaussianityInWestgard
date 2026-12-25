@@ -1,0 +1,57 @@
+Предупреждение:
+пакет 'PearsonDS' был собран под R версии 4.3.3 
+Selected 24 group(s); workers=2; B override=NA; M override=NA
+Предупреждения:
+                                     group_id    status seconds
+1                  target027_n20_normal_N1_b1 completed   43.08
+2                  target027_n20_normal_N2_b1 completed   82.69
+3       target027_n20_pearson_s1.0_k3.0_N1_b1 completed   66.67
+4       target027_n20_pearson_s1.0_k3.0_N2_b1 completed  115.50
+5                 target027_n100_normal_N1_b1 completed   44.95
+6                 target027_n100_normal_N2_b1 completed   76.53
+7      target027_n100_pearson_s1.0_k3.0_N1_b1 completed   76.53
+8      target027_n100_pearson_s1.0_k3.0_N2_b1 completed   95.33
+9              definition196_n20_normal_N1_b1 completed   27.47
+10             definition196_n20_normal_N2_b1 completed   61.81
+11  definition196_n20_pearson_s1.0_k3.0_N1_b1 completed   63.89
+12  definition196_n20_pearson_s1.0_k3.0_N2_b1 completed  111.00
+13            definition196_n100_normal_N1_b1 completed   24.62
+14            definition196_n100_normal_N2_b1 completed   39.82
+15 definition196_n100_pearson_s1.0_k3.0_N1_b1 completed   36.54
+16 definition196_n100_pearson_s1.0_k3.0_N2_b1 completed   68.85
+17        nonnormal_n20_mixture_0.05_n3_N1_b1 completed   59.65
+1: пакет 'PearsonDS' был собран под R версии 4.3.3 
+2: пакет 'PearsonDS' был собран под R версии 4.3.3 
+18        nonnormal_n20_mixture_0.05_n3_N2_b1 completed   94.19
+19      nonnormal_n20_pearson_s1.5_k3.0_N1_b1 completed   44.64
+20      nonnormal_n20_pearson_s1.5_k3.0_N2_b1 completed   90.09
+21        nonnormal_n50_mixture_0.05_n3_N1_b1 completed   64.05
+22        nonnormal_n50_mixture_0.05_n3_N2_b1 completed   75.79
+23      nonnormal_n50_pearson_s1.5_k3.0_N1_b1 completed   65.66
+24      nonnormal_n50_pearson_s1.5_k3.0_N2_b1 completed  124.92
+   elapsed_total_sec
+1             867.98
+2             867.98
+3             867.98
+4             867.98
+5             867.98
+6             867.98
+7             867.98
+8             867.98
+9             867.98
+10            867.98
+11            867.98
+12            867.98
+13            867.98
+14            867.98
+15            867.98
+16            867.98
+17            867.98
+18            867.98
+19            867.98
+20            867.98
+21            867.98
+22            867.98
+23            867.98
+24            867.98
+done; total_sec: 868 

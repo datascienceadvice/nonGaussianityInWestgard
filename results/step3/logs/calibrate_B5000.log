@@ -1,0 +1,29 @@
+Предупреждение:
+пакет 'PearsonDS' был собран под R версии 4.3.3 
+done 20 N 1 Full_m14 lambda 1.441339 val_q95 0.009 CI 0.0085 0.01 
+done 30 N 1 Full_m12 lambda 1.352515 val_q95 0.0085 CI 0.008 0.009 
+done 50 N 1 No10x/Full_m10 lambda 1.583398 val_q95 0.009 CI 0.009 0.0095 
+done 100 N 1 No10x/Full_m10 lambda 1.176062 val_q95 0.009 CI 0.009 0.0095 
+done 20 N 2 Full_m12 lambda 1.572931 val_q95 0.019 CI 0.018 0.02 
+done 30 N 2 Full_m12 lambda 1.320215 val_q95 0.018 CI 0.017 0.019 
+done 50 N 2 No10x/Full_m10 lambda 1.308252 val_q95 0.018 CI 0.0175 0.019 
+done 100 N 2 No10x/Full_m10 lambda 1.153033 val_q95 0.018 CI 0.0175 0.0185 
+rows: 8 
+   n N         policy target_q95   lambda cal_q95 val_q95 val_q95_ci_low
+  20 1       Full_m14      0.009 1.441339   0.009  0.0090         0.0085
+  30 1       Full_m12      0.009 1.352515   0.009  0.0085         0.0080
+  50 1 No10x/Full_m10      0.009 1.583398   0.009  0.0090         0.0090
+ 100 1 No10x/Full_m10      0.009 1.176062   0.009  0.0090         0.0090
+  20 2       Full_m12      0.018 1.572931   0.018  0.0190         0.0180
+  30 2       Full_m12      0.018 1.320215   0.018  0.0180         0.0170
+  50 2 No10x/Full_m10      0.018 1.308252   0.018  0.0180         0.0175
+ 100 2 No10x/Full_m10      0.018 1.153033   0.018  0.0180         0.0175
+ val_q95_ci_high ci_ok
+          0.0100  TRUE
+          0.0090  TRUE
+          0.0095  TRUE
+          0.0095  TRUE
+          0.0200  TRUE
+          0.0190  TRUE
+          0.0190  TRUE
+          0.0185  TRUE

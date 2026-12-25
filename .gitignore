@@ -1,0 +1,36 @@
+# Article drafts and manuscript-production files (kept locally, not in git)
+/article/
+
+# Converter scripts used only for manuscript assembly
+/tools/
+
+# Lean build cache and generated verification artifacts
+.lake/
+*.olean
+*.ilean
+*.trace
+
+# R transient state
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Transient run-status snapshots
+run_status_*.csv
+
+# Generated publication-figure output
+**/figures_pub/
+
+# Editor / OS junk
+*.tmp
+*.temp
+*.bak
+*~
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,450 @@
+        suite   n      distribution N        policy sigma_level p95_rate_null
+449      main 100            normal 1       Classic           5      0.028000
+451      main 100            normal 1     Tol_only3           5      0.029025
+453      main 100            normal 1 Tol_scale_all           5      0.032000
+455      main 100            normal 1    Tol_scale2           5      0.030000
+457      main 100            normal 2       Classic           5      0.047500
+459      main 100            normal 2     Tol_only3           5      0.049500
+461      main 100            normal 2 Tol_scale_all           5      0.054000
+463      main 100            normal 2    Tol_scale2           5      0.050500
+465      main 100 pearson_s1.0_k3.0 1       Classic           5      0.045500
+467      main 100 pearson_s1.0_k3.0 1     Tol_only3           5      0.046500
+469      main 100 pearson_s1.0_k3.0 1 Tol_scale_all           5      0.049500
+471      main 100 pearson_s1.0_k3.0 1    Tol_scale2           5      0.047000
+473      main 100 pearson_s1.0_k3.0 2       Classic           5      0.080000
+475      main 100 pearson_s1.0_k3.0 2     Tol_only3           5      0.082500
+477      main 100 pearson_s1.0_k3.0 2 Tol_scale_all           5      0.087000
+479      main 100 pearson_s1.0_k3.0 2    Tol_scale2           5      0.083000
+481      main  20            normal 1       Classic           5      0.084525
+483      main  20            normal 1     Tol_only3           5      0.072500
+485      main  20            normal 1 Tol_scale_all           5      0.039025
+487      main  20            normal 1    Tol_scale2           5      0.064525
+489      main  20            normal 2       Classic           5      0.141025
+491      main  20            normal 2     Tol_only3           5      0.120500
+493      main  20            normal 2 Tol_scale_all           5      0.067025
+495      main  20            normal 2    Tol_scale2           5      0.108000
+497      main  20 pearson_s1.0_k3.0 1       Classic           5      0.123025
+499      main  20 pearson_s1.0_k3.0 1     Tol_only3           5      0.108025
+501      main  20 pearson_s1.0_k3.0 1 Tol_scale_all           5      0.071050
+503      main  20 pearson_s1.0_k3.0 1    Tol_scale2           5      0.100500
+505      main  20 pearson_s1.0_k3.0 2       Classic           5      0.199000
+507      main  20 pearson_s1.0_k3.0 2     Tol_only3           5      0.173025
+509      main  20 pearson_s1.0_k3.0 2 Tol_scale_all           5      0.116050
+511      main  20 pearson_s1.0_k3.0 2    Tol_scale2           5      0.161000
+513      main  30            normal 1       Classic           5      0.060000
+515      main  30            normal 1     Tol_only3           5      0.053000
+517      main  30            normal 1 Tol_scale_all           5      0.036000
+519      main  30            normal 1    Tol_scale2           5      0.049025
+521      main  30            normal 2       Classic           5      0.097025
+523      main  30            normal 2     Tol_only3           5      0.084025
+525      main  30            normal 2 Tol_scale_all           5      0.057000
+527      main  30            normal 2    Tol_scale2           5      0.078500
+529      main  30 pearson_s1.0_k3.0 1       Classic           5      0.085025
+531      main  30 pearson_s1.0_k3.0 1     Tol_only3           5      0.077500
+533      main  30 pearson_s1.0_k3.0 1 Tol_scale_all           5      0.061000
+535      main  30 pearson_s1.0_k3.0 1    Tol_scale2           5      0.074500
+537      main  30 pearson_s1.0_k3.0 2       Classic           5      0.139500
+539      main  30 pearson_s1.0_k3.0 2     Tol_only3           5      0.125000
+541      main  30 pearson_s1.0_k3.0 2 Tol_scale_all           5      0.099000
+543      main  30 pearson_s1.0_k3.0 2    Tol_scale2           5      0.120525
+545      main  50            normal 1       Classic           5      0.041025
+547      main  50            normal 1     Tol_only3           5      0.038500
+549      main  50            normal 1 Tol_scale_all           5      0.033000
+551      main  50            normal 1    Tol_scale2           5      0.037000
+553      main  50            normal 2       Classic           5      0.071000
+555      main  50            normal 2     Tol_only3           5      0.066000
+557      main  50            normal 2 Tol_scale_all           5      0.056500
+559      main  50            normal 2    Tol_scale2           5      0.064500
+561      main  50 pearson_s1.0_k3.0 1       Classic           5      0.063500
+563      main  50 pearson_s1.0_k3.0 1     Tol_only3           5      0.060025
+565      main  50 pearson_s1.0_k3.0 1 Tol_scale_all           5      0.054525
+567      main  50 pearson_s1.0_k3.0 1    Tol_scale2           5      0.059000
+569      main  50 pearson_s1.0_k3.0 2       Classic           5      0.105000
+571      main  50 pearson_s1.0_k3.0 2     Tol_only3           5      0.099500
+573      main  50 pearson_s1.0_k3.0 2 Tol_scale_all           5      0.090000
+575      main  50 pearson_s1.0_k3.0 2    Tol_scale2           5      0.098000
+577 nonnormal  20   mixture_0.05_n3 1       Classic           5      0.111550
+579 nonnormal  20   mixture_0.05_n3 1     Tol_only3           5      0.100050
+581 nonnormal  20   mixture_0.05_n3 1 Tol_scale_all           5      0.066025
+583 nonnormal  20   mixture_0.05_n3 2       Classic           5      0.176050
+585 nonnormal  20   mixture_0.05_n3 2     Tol_only3           5      0.158025
+587 nonnormal  20   mixture_0.05_n3 2 Tol_scale_all           5      0.107575
+589 nonnormal  20 pearson_s1.5_k3.0 1       Classic           5      0.138525
+591 nonnormal  20 pearson_s1.5_k3.0 1     Tol_only3           5      0.125625
+593 nonnormal  20 pearson_s1.5_k3.0 1 Tol_scale_all           5      0.091525
+595 nonnormal  20 pearson_s1.5_k3.0 2       Classic           5      0.248025
+597 nonnormal  20 pearson_s1.5_k3.0 2     Tol_only3           5      0.225525
+599 nonnormal  20 pearson_s1.5_k3.0 2 Tol_scale_all           5      0.167075
+601 nonnormal  50   mixture_0.05_n3 1       Classic           5      0.062000
+603 nonnormal  50   mixture_0.05_n3 1     Tol_only3           5      0.059000
+605 nonnormal  50   mixture_0.05_n3 1 Tol_scale_all           5      0.054000
+607 nonnormal  50   mixture_0.05_n3 2       Classic           5      0.103000
+609 nonnormal  50   mixture_0.05_n3 2     Tol_only3           5      0.098525
+611 nonnormal  50   mixture_0.05_n3 2 Tol_scale_all           5      0.090025
+613 nonnormal  50 pearson_s1.5_k3.0 1       Classic           5      0.083500
+615 nonnormal  50 pearson_s1.5_k3.0 1     Tol_only3           5      0.080500
+617 nonnormal  50 pearson_s1.5_k3.0 1 Tol_scale_all           5      0.074525
+619 nonnormal  50 pearson_s1.5_k3.0 2       Classic           5      0.134025
+621 nonnormal  50 pearson_s1.5_k3.0 2     Tol_only3           5      0.129500
+623 nonnormal  50 pearson_s1.5_k3.0 2 Tol_scale_all           5      0.118025
+625 target027 100            normal 1       Classic           5      0.029500
+627 target027 100            normal 1     Tol_only3           5      0.025000
+629 target027 100            normal 1 Tol_scale_all           5      0.014500
+631 target027 100            normal 2       Classic           5      0.046525
+633 target027 100            normal 2     Tol_only3           5      0.041000
+635 target027 100            normal 2 Tol_scale_all           5      0.022525
+637 target027 100 pearson_s1.0_k3.0 1       Classic           5      0.046500
+639 target027 100 pearson_s1.0_k3.0 1     Tol_only3           5      0.041500
+641 target027 100 pearson_s1.0_k3.0 1 Tol_scale_all           5      0.029000
+643 target027 100 pearson_s1.0_k3.0 2       Classic           5      0.080525
+645 target027 100 pearson_s1.0_k3.0 2     Tol_only3           5      0.070025
+647 target027 100 pearson_s1.0_k3.0 2 Tol_scale_all           5      0.050525
+649 target027  20            normal 1       Classic           5      0.089500
+651 target027  20            normal 1     Tol_only3           5      0.073025
+653 target027  20            normal 1 Tol_scale_all           5      0.024525
+655 target027  20            normal 2       Classic           5      0.147525
+657 target027  20            normal 2     Tol_only3           5      0.120025
+659 target027  20            normal 2 Tol_scale_all           5      0.043575
+661 target027  20 pearson_s1.0_k3.0 1       Classic           5      0.114000
+663 target027  20 pearson_s1.0_k3.0 1     Tol_only3           5      0.098575
+665 target027  20 pearson_s1.0_k3.0 1 Tol_scale_all           5      0.051000
+667 target027  20 pearson_s1.0_k3.0 2       Classic           5      0.193550
+669 target027  20 pearson_s1.0_k3.0 2     Tol_only3           5      0.168000
+671 target027  20 pearson_s1.0_k3.0 2 Tol_scale_all           5      0.084025
+673      main 100            normal 1       Classic           6      0.028000
+675      main 100            normal 1     Tol_only3           6      0.029025
+677      main 100            normal 1 Tol_scale_all           6      0.032000
+679      main 100            normal 1    Tol_scale2           6      0.030000
+681      main 100            normal 2       Classic           6      0.047500
+683      main 100            normal 2     Tol_only3           6      0.049500
+685      main 100            normal 2 Tol_scale_all           6      0.054000
+687      main 100            normal 2    Tol_scale2           6      0.050500
+689      main 100 pearson_s1.0_k3.0 1       Classic           6      0.045500
+691      main 100 pearson_s1.0_k3.0 1     Tol_only3           6      0.046500
+693      main 100 pearson_s1.0_k3.0 1 Tol_scale_all           6      0.049500
+695      main 100 pearson_s1.0_k3.0 1    Tol_scale2           6      0.047000
+697      main 100 pearson_s1.0_k3.0 2       Classic           6      0.080000
+699      main 100 pearson_s1.0_k3.0 2     Tol_only3           6      0.082500
+701      main 100 pearson_s1.0_k3.0 2 Tol_scale_all           6      0.087000
+703      main 100 pearson_s1.0_k3.0 2    Tol_scale2           6      0.083000
+705      main  20            normal 1       Classic           6      0.084525
+707      main  20            normal 1     Tol_only3           6      0.072500
+709      main  20            normal 1 Tol_scale_all           6      0.039025
+711      main  20            normal 1    Tol_scale2           6      0.064525
+713      main  20            normal 2       Classic           6      0.141025
+715      main  20            normal 2     Tol_only3           6      0.120500
+717      main  20            normal 2 Tol_scale_all           6      0.067025
+719      main  20            normal 2    Tol_scale2           6      0.108000
+721      main  20 pearson_s1.0_k3.0 1       Classic           6      0.123025
+723      main  20 pearson_s1.0_k3.0 1     Tol_only3           6      0.108025
+725      main  20 pearson_s1.0_k3.0 1 Tol_scale_all           6      0.071050
+727      main  20 pearson_s1.0_k3.0 1    Tol_scale2           6      0.100500
+729      main  20 pearson_s1.0_k3.0 2       Classic           6      0.199000
+731      main  20 pearson_s1.0_k3.0 2     Tol_only3           6      0.173025
+733      main  20 pearson_s1.0_k3.0 2 Tol_scale_all           6      0.116050
+735      main  20 pearson_s1.0_k3.0 2    Tol_scale2           6      0.161000
+737      main  30            normal 1       Classic           6      0.060000
+739      main  30            normal 1     Tol_only3           6      0.053000
+741      main  30            normal 1 Tol_scale_all           6      0.036000
+743      main  30            normal 1    Tol_scale2           6      0.049025
+745      main  30            normal 2       Classic           6      0.097025
+747      main  30            normal 2     Tol_only3           6      0.084025
+749      main  30            normal 2 Tol_scale_all           6      0.057000
+751      main  30            normal 2    Tol_scale2           6      0.078500
+753      main  30 pearson_s1.0_k3.0 1       Classic           6      0.085025
+755      main  30 pearson_s1.0_k3.0 1     Tol_only3           6      0.077500
+757      main  30 pearson_s1.0_k3.0 1 Tol_scale_all           6      0.061000
+759      main  30 pearson_s1.0_k3.0 1    Tol_scale2           6      0.074500
+761      main  30 pearson_s1.0_k3.0 2       Classic           6      0.139500
+763      main  30 pearson_s1.0_k3.0 2     Tol_only3           6      0.125000
+765      main  30 pearson_s1.0_k3.0 2 Tol_scale_all           6      0.099000
+767      main  30 pearson_s1.0_k3.0 2    Tol_scale2           6      0.120525
+769      main  50            normal 1       Classic           6      0.041025
+771      main  50            normal 1     Tol_only3           6      0.038500
+773      main  50            normal 1 Tol_scale_all           6      0.033000
+775      main  50            normal 1    Tol_scale2           6      0.037000
+777      main  50            normal 2       Classic           6      0.071000
+779      main  50            normal 2     Tol_only3           6      0.066000
+781      main  50            normal 2 Tol_scale_all           6      0.056500
+783      main  50            normal 2    Tol_scale2           6      0.064500
+785      main  50 pearson_s1.0_k3.0 1       Classic           6      0.063500
+787      main  50 pearson_s1.0_k3.0 1     Tol_only3           6      0.060025
+789      main  50 pearson_s1.0_k3.0 1 Tol_scale_all           6      0.054525
+791      main  50 pearson_s1.0_k3.0 1    Tol_scale2           6      0.059000
+793      main  50 pearson_s1.0_k3.0 2       Classic           6      0.105000
+795      main  50 pearson_s1.0_k3.0 2     Tol_only3           6      0.099500
+797      main  50 pearson_s1.0_k3.0 2 Tol_scale_all           6      0.090000
+799      main  50 pearson_s1.0_k3.0 2    Tol_scale2           6      0.098000
+801 nonnormal  20   mixture_0.05_n3 1       Classic           6      0.111550
+803 nonnormal  20   mixture_0.05_n3 1     Tol_only3           6      0.100050
+805 nonnormal  20   mixture_0.05_n3 1 Tol_scale_all           6      0.066025
+807 nonnormal  20   mixture_0.05_n3 2       Classic           6      0.176050
+809 nonnormal  20   mixture_0.05_n3 2     Tol_only3           6      0.158025
+811 nonnormal  20   mixture_0.05_n3 2 Tol_scale_all           6      0.107575
+813 nonnormal  20 pearson_s1.5_k3.0 1       Classic           6      0.138525
+815 nonnormal  20 pearson_s1.5_k3.0 1     Tol_only3           6      0.125625
+817 nonnormal  20 pearson_s1.5_k3.0 1 Tol_scale_all           6      0.091525
+819 nonnormal  20 pearson_s1.5_k3.0 2       Classic           6      0.248025
+821 nonnormal  20 pearson_s1.5_k3.0 2     Tol_only3           6      0.225525
+823 nonnormal  20 pearson_s1.5_k3.0 2 Tol_scale_all           6      0.167075
+825 nonnormal  50   mixture_0.05_n3 1       Classic           6      0.062000
+827 nonnormal  50   mixture_0.05_n3 1     Tol_only3           6      0.059000
+829 nonnormal  50   mixture_0.05_n3 1 Tol_scale_all           6      0.054000
+831 nonnormal  50   mixture_0.05_n3 2       Classic           6      0.103000
+833 nonnormal  50   mixture_0.05_n3 2     Tol_only3           6      0.098525
+835 nonnormal  50   mixture_0.05_n3 2 Tol_scale_all           6      0.090025
+837 nonnormal  50 pearson_s1.5_k3.0 1       Classic           6      0.083500
+839 nonnormal  50 pearson_s1.5_k3.0 1     Tol_only3           6      0.080500
+841 nonnormal  50 pearson_s1.5_k3.0 1 Tol_scale_all           6      0.074525
+843 nonnormal  50 pearson_s1.5_k3.0 2       Classic           6      0.134025
+845 nonnormal  50 pearson_s1.5_k3.0 2     Tol_only3           6      0.129500
+847 nonnormal  50 pearson_s1.5_k3.0 2 Tol_scale_all           6      0.118025
+849 target027 100            normal 1       Classic           6      0.029500
+851 target027 100            normal 1     Tol_only3           6      0.025000
+853 target027 100            normal 1 Tol_scale_all           6      0.014500
+855 target027 100            normal 2       Classic           6      0.046525
+857 target027 100            normal 2     Tol_only3           6      0.041000
+859 target027 100            normal 2 Tol_scale_all           6      0.022525
+861 target027 100 pearson_s1.0_k3.0 1       Classic           6      0.046500
+863 target027 100 pearson_s1.0_k3.0 1     Tol_only3           6      0.041500
+865 target027 100 pearson_s1.0_k3.0 1 Tol_scale_all           6      0.029000
+867 target027 100 pearson_s1.0_k3.0 2       Classic           6      0.080525
+869 target027 100 pearson_s1.0_k3.0 2     Tol_only3           6      0.070025
+871 target027 100 pearson_s1.0_k3.0 2 Tol_scale_all           6      0.050525
+873 target027  20            normal 1       Classic           6      0.089500
+875 target027  20            normal 1     Tol_only3           6      0.073025
+877 target027  20            normal 1 Tol_scale_all           6      0.024525
+879 target027  20            normal 2       Classic           6      0.147525
+881 target027  20            normal 2     Tol_only3           6      0.120025
+883 target027  20            normal 2 Tol_scale_all           6      0.043575
+885 target027  20 pearson_s1.0_k3.0 1       Classic           6      0.114000
+887 target027  20 pearson_s1.0_k3.0 1     Tol_only3           6      0.098575
+889 target027  20 pearson_s1.0_k3.0 1 Tol_scale_all           6      0.051000
+891 target027  20 pearson_s1.0_k3.0 2       Classic           6      0.193550
+893 target027  20 pearson_s1.0_k3.0 2     Tol_only3           6      0.168000
+895 target027  20 pearson_s1.0_k3.0 2 Tol_scale_all           6      0.084025
+         P_ed pfr_ok ped_ok decision
+449 0.9990788  FALSE   TRUE    FALSE
+451 0.9991058  FALSE   TRUE    FALSE
+453 0.9991445  FALSE   TRUE    FALSE
+455 0.9991243  FALSE   TRUE    FALSE
+457 0.9999233  FALSE   TRUE    FALSE
+459 0.9999322  FALSE   TRUE    FALSE
+461 0.9999340  FALSE   TRUE    FALSE
+463 0.9999332  FALSE   TRUE    FALSE
+465 0.9996410  FALSE   TRUE    FALSE
+467 0.9996585  FALSE   TRUE    FALSE
+469 0.9996732  FALSE   TRUE    FALSE
+471 0.9996698  FALSE   TRUE    FALSE
+473 0.9999170  FALSE   TRUE    FALSE
+475 0.9999260  FALSE   TRUE    FALSE
+477 0.9999265  FALSE   TRUE    FALSE
+479 0.9999265  FALSE   TRUE    FALSE
+481 0.9987470  FALSE   TRUE    FALSE
+483 0.9984618  FALSE   TRUE    FALSE
+485 0.9979185  FALSE   TRUE    FALSE
+487 0.9981765  FALSE   TRUE    FALSE
+489 0.9999193  FALSE   TRUE    FALSE
+491 0.9998150  FALSE   TRUE    FALSE
+493 0.9997645  FALSE   TRUE    FALSE
+495 0.9997685  FALSE   TRUE    FALSE
+497 0.9994962  FALSE   TRUE    FALSE
+499 0.9993857  FALSE   TRUE    FALSE
+501 0.9991678  FALSE   TRUE    FALSE
+503 0.9992450  FALSE   TRUE    FALSE
+505 0.9999117  FALSE   TRUE    FALSE
+507 0.9998205  FALSE   TRUE    FALSE
+509 0.9997700  FALSE   TRUE    FALSE
+511 0.9997732  FALSE   TRUE    FALSE
+513 0.9988773  FALSE   TRUE    FALSE
+515 0.9987097  FALSE   TRUE    FALSE
+517 0.9984590  FALSE   TRUE    FALSE
+519 0.9985723  FALSE   TRUE    FALSE
+521 0.9999113  FALSE   TRUE    FALSE
+523 0.9998537  FALSE   TRUE    FALSE
+525 0.9998345  FALSE   TRUE    FALSE
+527 0.9998375  FALSE   TRUE    FALSE
+529 0.9995658  FALSE   TRUE    FALSE
+531 0.9994940  FALSE   TRUE    FALSE
+533 0.9993867  FALSE   TRUE    FALSE
+535 0.9994190  FALSE   TRUE    FALSE
+537 0.9999125  FALSE   TRUE    FALSE
+539 0.9998595  FALSE   TRUE    FALSE
+541 0.9998423  FALSE   TRUE    FALSE
+543 0.9998432  FALSE   TRUE    FALSE
+545 0.9989940  FALSE   TRUE    FALSE
+547 0.9989280  FALSE   TRUE    FALSE
+549 0.9988520  FALSE   TRUE    FALSE
+551 0.9988920  FALSE   TRUE    FALSE
+553 0.9999135  FALSE   TRUE    FALSE
+555 0.9998965  FALSE   TRUE    FALSE
+557 0.9998930  FALSE   TRUE    FALSE
+559 0.9998935  FALSE   TRUE    FALSE
+561 0.9996107  FALSE   TRUE    FALSE
+563 0.9995797  FALSE   TRUE    FALSE
+565 0.9995382  FALSE   TRUE    FALSE
+567 0.9995500  FALSE   TRUE    FALSE
+569 0.9999172  FALSE   TRUE    FALSE
+571 0.9998960  FALSE   TRUE    FALSE
+573 0.9998917  FALSE   TRUE    FALSE
+575 0.9998917  FALSE   TRUE    FALSE
+577 0.9950270  FALSE   TRUE    FALSE
+579 0.9944035  FALSE   TRUE    FALSE
+581 0.9913640  FALSE   TRUE    FALSE
+583 0.9999205  FALSE   TRUE    FALSE
+585 0.9998270  FALSE   TRUE    FALSE
+587 0.9997475  FALSE   TRUE    FALSE
+589 0.9996705  FALSE   TRUE    FALSE
+591 0.9995710  FALSE   TRUE    FALSE
+593 0.9994125  FALSE   TRUE    FALSE
+595 0.9999045  FALSE   TRUE    FALSE
+597 0.9998180  FALSE   TRUE    FALSE
+599 0.9997695  FALSE   TRUE    FALSE
+601 0.9953640  FALSE   TRUE    FALSE
+603 0.9951695  FALSE   TRUE    FALSE
+605 0.9946180  FALSE   TRUE    FALSE
+607 0.9999190  FALSE   TRUE    FALSE
+609 0.9999000  FALSE   TRUE    FALSE
+611 0.9998890  FALSE   TRUE    FALSE
+613 0.9996940  FALSE   TRUE    FALSE
+615 0.9996695  FALSE   TRUE    FALSE
+617 0.9996425  FALSE   TRUE    FALSE
+619 0.9999125  FALSE   TRUE    FALSE
+621 0.9998890  FALSE   TRUE    FALSE
+623 0.9998845  FALSE   TRUE    FALSE
+625 0.9990035  FALSE   TRUE    FALSE
+627 0.9988175  FALSE   TRUE    FALSE
+629 0.9985425  FALSE   TRUE    FALSE
+631 0.9999295  FALSE   TRUE    FALSE
+633 0.9998545  FALSE   TRUE    FALSE
+635 0.9998310  FALSE   TRUE    FALSE
+637 0.9996420  FALSE   TRUE    FALSE
+639 0.9995310  FALSE   TRUE    FALSE
+641 0.9994065  FALSE   TRUE    FALSE
+643 0.9999055  FALSE   TRUE    FALSE
+645 0.9998235  FALSE   TRUE    FALSE
+647 0.9998045  FALSE   TRUE    FALSE
+649 0.9987605  FALSE   TRUE    FALSE
+651 0.9983240  FALSE   TRUE    FALSE
+653 0.9971220  FALSE   TRUE    FALSE
+655 0.9999125  FALSE   TRUE    FALSE
+657 0.9996905  FALSE   TRUE    FALSE
+659 0.9995145  FALSE   TRUE    FALSE
+661 0.9995270  FALSE   TRUE    FALSE
+663 0.9993100  FALSE   TRUE    FALSE
+665 0.9988190  FALSE   TRUE    FALSE
+667 0.9999185  FALSE   TRUE    FALSE
+669 0.9997270  FALSE   TRUE    FALSE
+671 0.9995750  FALSE   TRUE    FALSE
+673 0.9999445  FALSE   TRUE    FALSE
+675 0.9999480  FALSE   TRUE    FALSE
+677 0.9999495  FALSE   TRUE    FALSE
+679 0.9999488  FALSE   TRUE    FALSE
+681 0.9999953  FALSE   TRUE    FALSE
+683 0.9999957  FALSE   TRUE    FALSE
+685 0.9999957  FALSE   TRUE    FALSE
+687 0.9999957  FALSE   TRUE    FALSE
+689 0.9999600  FALSE   TRUE    FALSE
+691 0.9999642  FALSE   TRUE    FALSE
+693 0.9999647  FALSE   TRUE    FALSE
+695 0.9999645  FALSE   TRUE    FALSE
+697 0.9999953  FALSE   TRUE    FALSE
+699 0.9999963  FALSE   TRUE    FALSE
+701 0.9999963  FALSE   TRUE    FALSE
+703 0.9999963  FALSE   TRUE    FALSE
+705 0.9999122  FALSE   TRUE    FALSE
+707 0.9998340  FALSE   TRUE    FALSE
+709 0.9997987  FALSE   TRUE    FALSE
+711 0.9998058  FALSE   TRUE    FALSE
+713 0.9999970  FALSE   TRUE    FALSE
+715 0.9999735  FALSE   TRUE    FALSE
+717 0.9999712  FALSE   TRUE    FALSE
+719 0.9999712  FALSE   TRUE    FALSE
+721 0.9999128  FALSE   TRUE    FALSE
+723 0.9998398  FALSE   TRUE    FALSE
+725 0.9998015  FALSE   TRUE    FALSE
+727 0.9998080  FALSE   TRUE    FALSE
+729 0.9999945  FALSE   TRUE    FALSE
+731 0.9999685  FALSE   TRUE    FALSE
+733 0.9999657  FALSE   TRUE    FALSE
+735 0.9999657  FALSE   TRUE    FALSE
+737 0.9999330  FALSE   TRUE    FALSE
+739 0.9998950  FALSE   TRUE    FALSE
+741 0.9998792  FALSE   TRUE    FALSE
+743 0.9998835  FALSE   TRUE    FALSE
+745 0.9999950  FALSE   TRUE    FALSE
+747 0.9999845  FALSE   TRUE    FALSE
+749 0.9999843  FALSE   TRUE    FALSE
+751 0.9999845  FALSE   TRUE    FALSE
+753 0.9999330  FALSE   TRUE    FALSE
+755 0.9998923  FALSE   TRUE    FALSE
+757 0.9998760  FALSE   TRUE    FALSE
+759 0.9998775  FALSE   TRUE    FALSE
+761 0.9999948  FALSE   TRUE    FALSE
+763 0.9999822  FALSE   TRUE    FALSE
+765 0.9999797  FALSE   TRUE    FALSE
+767 0.9999797  FALSE   TRUE    FALSE
+769 0.9999362  FALSE   TRUE    FALSE
+771 0.9999227  FALSE   TRUE    FALSE
+773 0.9999170  FALSE   TRUE    FALSE
+775 0.9999185  FALSE   TRUE    FALSE
+777 0.9999957  FALSE   TRUE    FALSE
+779 0.9999930  FALSE   TRUE    FALSE
+781 0.9999927  FALSE   TRUE    FALSE
+783 0.9999927  FALSE   TRUE    FALSE
+785 0.9999383  FALSE   TRUE    FALSE
+787 0.9999265  FALSE   TRUE    FALSE
+789 0.9999230  FALSE   TRUE    FALSE
+791 0.9999233  FALSE   TRUE    FALSE
+793 0.9999960  FALSE   TRUE    FALSE
+795 0.9999938  FALSE   TRUE    FALSE
+797 0.9999935  FALSE   TRUE    FALSE
+799 0.9999935  FALSE   TRUE    FALSE
+801 0.9991550  FALSE   TRUE    FALSE
+803 0.9989450  FALSE   TRUE    FALSE
+805 0.9982425  FALSE   TRUE    FALSE
+807 0.9999915  FALSE   TRUE    FALSE
+809 0.9999745  FALSE   TRUE    FALSE
+811 0.9999710  FALSE   TRUE    FALSE
+813 0.9999175  FALSE   TRUE    FALSE
+815 0.9998355  FALSE   TRUE    FALSE
+817 0.9997990  FALSE   TRUE    FALSE
+819 0.9999930  FALSE   TRUE    FALSE
+821 0.9999620  FALSE   TRUE    FALSE
+823 0.9999555  FALSE   TRUE    FALSE
+825 0.9993520  FALSE   TRUE    FALSE
+827 0.9992995  FALSE   TRUE    FALSE
+829 0.9992025  FALSE   TRUE    FALSE
+831 0.9999965  FALSE   TRUE    FALSE
+833 0.9999940  FALSE   TRUE    FALSE
+835 0.9999940  FALSE   TRUE    FALSE
+837 0.9999530  FALSE   TRUE    FALSE
+839 0.9999365  FALSE   TRUE    FALSE
+841 0.9999365  FALSE   TRUE    FALSE
+843 0.9999955  FALSE   TRUE    FALSE
+845 0.9999930  FALSE   TRUE    FALSE
+847 0.9999930  FALSE   TRUE    FALSE
+849 0.9999310  FALSE   TRUE    FALSE
+851 0.9998860  FALSE   TRUE    FALSE
+853 0.9998695  FALSE   TRUE    FALSE
+855 0.9999965  FALSE   TRUE    FALSE
+857 0.9999865  FALSE   TRUE    FALSE
+859 0.9999865  FALSE   TRUE    FALSE
+861 0.9999545  FALSE   TRUE    FALSE
+863 0.9999020  FALSE   TRUE    FALSE
+865 0.9998930  FALSE   TRUE    FALSE
+867 0.9999965  FALSE   TRUE    FALSE
+869 0.9999865  FALSE   TRUE    FALSE
+871 0.9999865  FALSE   TRUE    FALSE
+873 0.9999065  FALSE   TRUE    FALSE
+875 0.9997405  FALSE   TRUE    FALSE
+877 0.9996255  FALSE   TRUE    FALSE
+879 0.9999940  FALSE   TRUE    FALSE
+881 0.9999010  FALSE   TRUE    FALSE
+883 0.9998890  FALSE   TRUE    FALSE
+885 0.9999220  FALSE   TRUE    FALSE
+887 0.9997635  FALSE   TRUE    FALSE
+889 0.9996475  FALSE   TRUE    FALSE
+891 0.9999910  FALSE   TRUE    FALSE
+893 0.9999070  FALSE   TRUE    FALSE
+895 0.9998940  FALSE   TRUE    FALSE

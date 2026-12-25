@@ -1,0 +1,3 @@
+"object","max_abs_difference","identical","rng_kind"
+"rate",0,TRUE,"Mersenne-Twister"
+"first",0,TRUE,"Mersenne-Twister"

@@ -1,0 +1,232 @@
+{
+  "generated_at": "2026-12-24 22:55:09 MSK",
+  "r_version": "R version 4.3.1 (2023-06-16 ucrt)",
+  "rng_kind": ["Mersenne-Twister", "Inversion", "Rejection"],
+  "lean_version": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "package_versions": {
+    "PearsonDS": "1.3.2",
+    "tolerance": "3.0.0",
+    "matrixStats": "1.5.0",
+    "robustbase": "0.99.6"
+  },
+  "raw": [
+    {
+      "file": "results/step3/raw/p_ed_evaluation.rds",
+      "bytes": 6723,
+      "md5": "13b4783a59cd3684b0911277219dbb11"
+    },
+    {
+      "file": "results/step3/raw/union_calibration_n100_N1.rds",
+      "bytes": 929,
+      "md5": "33cf41ca778dc21664045ec7820cd824"
+    },
+    {
+      "file": "results/step3/raw/union_calibration_n100_N2.rds",
+      "bytes": 943,
+      "md5": "cce7c1e21f580356595be829bd7b661e"
+    },
+    {
+      "file": "results/step3/raw/union_calibration_n20_N1.rds",
+      "bytes": 1081,
+      "md5": "489d0e2b67160f1a4f58c672e47a6554"
+    },
+    {
+      "file": "results/step3/raw/union_calibration_n20_N2.rds",
+      "bytes": 1001,
+      "md5": "a2d71861abdad8162cae96629afe2f36"
+    },
+    {
+      "file": "results/step3/raw/union_calibration_n30_N1.rds",
+      "bytes": 1030,
+      "md5": "d76c28474519a5b6ac1df5043a53af3f"
+    },
+    {
+      "file": "results/step3/raw/union_calibration_n30_N2.rds",
+      "bytes": 998,
+      "md5": "799cd2cdc60029c6adec1ddfe2073e51"
+    },
+    {
+      "file": "results/step3/raw/union_calibration_n50_N1.rds",
+      "bytes": 995,
+      "md5": "4d42d054cca78c8258b1d63026e3576a"
+    },
+    {
+      "file": "results/step3/raw/union_calibration_n50_N2.rds",
+      "bytes": 975,
+      "md5": "67f9d3d2af4bcbdd04a84cdfdf8475ec"
+    },
+    {
+      "file": "results/step3/raw/union_recommended_B5000.rds",
+      "bytes": 846,
+      "md5": "64607588558f1e8a0fa57bfbadb22ec5"
+    }
+  ],
+  "tables": [
+    {
+      "file": "results/step3/tables/p_ed_grid.csv",
+      "bytes": 27693,
+      "md5": "399f465bc3145d376e21d09598748dd1"
+    },
+    {
+      "file": "results/step3/tables/p_ed_grid_B5000.csv",
+      "bytes": 6923,
+      "md5": "bdaf4985bd472294ca2a4051327df058"
+    },
+    {
+      "file": "results/step3/tables/rule_attribution_tol_scale_all.csv",
+      "bytes": 4218,
+      "md5": "fb2fa843ebaa646b0ad3afdd594f4e06"
+    },
+    {
+      "file": "results/step3/tables/skew_bootstrap_calibration_N1.csv",
+      "bytes": 1251,
+      "md5": "48c492417f61bb8e4d4b6e209f414718"
+    },
+    {
+      "file": "results/step3/tables/skew_bootstrap_calibration_N2.csv",
+      "bytes": 1285,
+      "md5": "80e3faddb0357f59dd16c7ddc7d06deb"
+    },
+    {
+      "file": "results/step3/tables/skew_oracle_calibration_N1.csv",
+      "bytes": 860,
+      "md5": "5116dc7240b84141cefe8ceb01a15e9b"
+    },
+    {
+      "file": "results/step3/tables/skew_oracle_calibration_N2.csv",
+      "bytes": 879,
+      "md5": "9b1f71d0f949c06cd91eea405d5bec25"
+    },
+    {
+      "file": "results/step3/tables/skew_union_summary.csv",
+      "bytes": 3367,
+      "md5": "4412b752e9f62ee110c71c205d473ddb"
+    },
+    {
+      "file": "results/step3/tables/union_calibration.csv",
+      "bytes": 18692,
+      "md5": "f05db342066ce8be78b0908bed2b9391"
+    },
+    {
+      "file": "results/step3/tables/union_calibration_primary.csv",
+      "bytes": 9444,
+      "md5": "ce4d241b7efccc660492b664a0a34c0a"
+    },
+    {
+      "file": "results/step3/tables/union_candidates_primary_L95.csv",
+      "bytes": 1352,
+      "md5": "2e79eb45467b16b75329f3c6cc682158"
+    },
+    {
+      "file": "results/step3/tables/union_decision_matrix.csv",
+      "bytes": 6934,
+      "md5": "ce94998d84fa7e17bdfc9c43ae1631cb"
+    },
+    {
+      "file": "results/step3/tables/union_decision_matrix_all.csv",
+      "bytes": 9681,
+      "md5": "bf034f777586ead235df0f769e5af0ad"
+    },
+    {
+      "file": "results/step3/tables/union_min_lambda_policy.csv",
+      "bytes": 650,
+      "md5": "b60747ca57b79619be14c67f885b5aa9"
+    },
+    {
+      "file": "results/step3/tables/union_re_detection.csv",
+      "bytes": 3051,
+      "md5": "274fd9ac9f85265caa93e8bb36c19e82"
+    },
+    {
+      "file": "results/step3/tables/union_recommended_B5000.csv",
+      "bytes": 1524,
+      "md5": "ff96259b7a9fbefbbcd7529c106fa4fa"
+    },
+    {
+      "file": "results/step3/tables/union_reliability_matrix.csv",
+      "bytes": 2939,
+      "md5": "047c22bc3bced2ce8c700ebd0e64846c"
+    },
+    {
+      "file": "results/step3/tables/union_winning_policy.csv",
+      "bytes": 686,
+      "md5": "f56fe246b0038c4ec150e87023bfe301"
+    }
+  ],
+  "figures": [
+    {
+      "file": "results/step3/figures/step3_attribution.png",
+      "bytes": 39413,
+      "md5": "d267b91193bec69357d46cc202ba19a0"
+    },
+    {
+      "file": "results/step3/figures/step3_lambda.png",
+      "bytes": 123810,
+      "md5": "055d6de9132aed1a5a9c0df29541e50c"
+    },
+    {
+      "file": "results/step3/figures/step3_ped.png",
+      "bytes": 85676,
+      "md5": "0aa69edeab23dc94e58e4e67ad77178b"
+    }
+  ],
+  "code_md5": {
+    "lean/Westgard/Basic.lean": "842a15e843ce38f594bba40844954be0",
+    "lean/Westgard/Bound.lean": "481a1a4e4a87e27203722523ebcac7f4",
+    "lean/Westgard/FiniteSample.lean": "b1c0a0a6f096edd93ab4c541b8030c8b",
+    "lean/Westgard/Inflation.lean": "b0bd92c7c5dc3ae760ecf451adcd1ceb",
+    "R/bridge_sim.R": "b2450c59d13c2a0e2862daab5f2aea50",
+    "R/distributions.R": "fd63b4f644e918e05a7a78e5c43763e7",
+    "R/estimators.R": "11343092b42c3c6e6ca3a096ff32a70a",
+    "R/make_figures.R": "702784806f9287cfda582d93913a05c8",
+    "R/null_sim.R": "01087773eef3923627ccf88923da0edc",
+    "R/probabilities.R": "3cfd0f0844952d21d0ee140ffd4a1a05",
+    "R/run_all.R": "9f125a34ef2f5355360e7b3d77e4fbe1",
+    "R/run_bridge.R": "22c02626d28404e7edd07b34afc1effa",
+    "R/run_fig1_data.R": "b291211b11a72fdf4deb62f5c6dc34f0",
+    "R/run_null_grid.R": "f9de9c94b38920c6fb9acf6181548418",
+    "R/run_table1.R": "dc3e17e89999878b6a0f4d07042e6a10",
+    "R/run_tolerance_table.R": "600c6fb74da3b223b97a6d87db33a3b7",
+    "R/six_sigma.R": "7816ed9ac5d8e4bf673487ae6d8a4803",
+    "R/step2_arl_diagnostics.R": "9809f79d88ef935a7bd85e03c71f8e5b",
+    "R/step2_audit_estimators.R": "875dcdd213b09703044e0e231b4b53ab",
+    "R/step2_audit_normal.R": "2889fa8a3a599b0106f29c3542bda46b",
+    "R/step2_audit_old_bridge.R": "10fcdba23256e105d54f816ae3a260c7",
+    "R/step2_audit_old_bridge_repro.R": "9eecdde58e01c3b5800cb7aa583eec3d",
+    "R/step2_audit_rng.R": "d67f6aaf165ae761414bdbdac708f1ed",
+    "R/step2_batch_consistency.R": "e832cefe8a2761c9c65b68f04e82044c",
+    "R/step2_config.R": "16d6214dea4be4f0dd707a1d970f9deb",
+    "R/step2_core.R": "554cf76f65366ef545dad45d219c7629",
+    "R/step2_decision.R": "b46e136f2fa0b02a212ed873edcfae27",
+    "R/step2_decision_single.R": "a6340f77ff6ccf32f702b78cca083e67",
+    "R/step2_figures.R": "63faed91f1352fdf49d4c68779275743",
+    "R/step2_flags.R": "60da67484630800e6e05918bbf686253",
+    "R/step2_manifest.R": "2be4c7a6042a13f76794a0b270fd6657",
+    "R/step2_run.R": "ed6ec1bc627c68e9adf8d8ebdda7bec8",
+    "R/step2_six_sigma.R": "26041398ea11d45c77c9da7116721a0a",
+    "R/step2_summarize.R": "60cdba0841b18cf951cfdbd561c0e988",
+    "R/step2_tables.R": "36cd1340540019b9a5344dc45eff63c7",
+    "R/step2_tests.R": "9dc136d71fc7f0c69381e6df9606aaf9",
+    "R/step2_verify.R": "dd2659b97ac9ea3a2f15d555200fd954",
+    "R/step3_attribution.R": "2825968df57f96bb9e9528940859ec9d",
+    "R/step3_calibrate.R": "29a19c50531ce681875e14db848c9698",
+    "R/step3_calibrate_B5000.R": "0cd6a13fc505d3178cc0932c112a069b",
+    "R/step3_core.R": "ee0e444968bbb2bca9931ea0f135c39e",
+    "R/step3_evaluate.R": "5633726b4a693588fd79a488c96d6e2a",
+    "R/step3_evaluate_B5000.R": "339ebb9d44ba485e27b32668fce4a9c6",
+    "R/step3_figures.R": "b996693d105d4f46499d97d5c728222c",
+    "R/step3_manifest.R": "bb7d3dee7ae7d42c6c8d1ed6e326913e",
+    "R/step3_skew_bootstrap.R": "53bb3ecf724ede8530ae320494314162",
+    "R/step3_skew_oracle.R": "32158a2145af9662436b52f8ce3138e3",
+    "R/step3_skew_tables.R": "ad234f169111355b0bb24208bbe9eb8a",
+    "R/step3_tables.R": "999c05fcafd6c8f8a824f3b71884e77c",
+    "R/step3_tests.R": "d08aa8e43c0f40eaa7dc64384bb0e920",
+    "R/step3_verify.R": "591c2aa59e236c7be054136717d5d12b",
+    "R/summarize.R": "629ae8ab3207660b561889af24e5ed0d",
+    "R/tables.R": "b2afad726d2017dbc9deda5507d5670e",
+    "R/tests.R": "76c39a52b31d80fff5287fd712d18f32",
+    "R/westgard.R": "a3f49c7007621906bc4e3a005d991b3e"
+  },
+  "architecture_note": "Stage 3 uses the plan_step3 rule set: R_4s only for N=2 (cross-level). Stage 2 used within-level R_4s for N=1, so stage 2 and stage 3 are not directly comparable without accounting for that difference.",
+  "calibration_note": "Normal union calibration: B=2000, M=2000, MT RNG. Primary L95 target is 1% for N=1 and 2% for N=2; both 1% and 2% targets were stored. Skew oracle uses B=1000; skew bootstrap uses B_train=2000, B_boot=1000, B_val=2000."
+}

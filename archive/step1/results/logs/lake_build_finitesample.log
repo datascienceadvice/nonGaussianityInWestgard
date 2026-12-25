@@ -1,0 +1,47 @@
+⚠ [6167/6170] Replayed Westgard.Basic
+warning: Westgard\Basic.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard\Basic.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard/Basic.lean:1:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [6168/6170] Ran Westgard.Basic:irArts
+warning: Westgard\Basic.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard\Basic.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [6169/6170] Building Westgard.FiniteSample (25s)
+warning: Westgard\FiniteSample.lean: imports `Mathlib.Probability.Independence.Integration` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard\FiniteSample.lean: imports `Mathlib.Probability.Moments.Variance` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard\FiniteSample.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard\FiniteSample.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard\FiniteSample.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard\FiniteSample.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard\FiniteSample.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard\FiniteSample.lean: imports `Mathlib.Tactic.FunProp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard\Basic.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard\Basic.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard\Basic.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Westgard\Basic.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=D:\lair\nonGaussianityInWestgard\lean\.lake\packages\Cli\.lake\build\lib\lean;D:\lair\nonGaussianityInWestgard\lean\.lake\packages\batteries\.lake\build\lib\lean;D:\lair\nonGaussianityInWestgard\lean\.lake\packages\Qq\.lake\build\lib\lean;D:\lair\nonGaussianityInWestgard\lean\.lake\packages\aesop\.lake\build\lib\lean;D:\lair\nonGaussianityInWestgard\lean\.lake\packages\proofwidgets\.lake\build\lib\lean;D:\lair\nonGaussianityInWestgard\lean\.lake\packages\importGraph\.lake\build\lib\lean;D:\lair\nonGaussianityInWestgard\lean\.lake\packages\LeanSearchClient\.lake\build\lib\lean;D:\lair\nonGaussianityInWestgard\lean\.lake\packages\plausible\.lake\build\lib\lean;D:\lair\nonGaussianityInWestgard\lean\.lake\packages\mathlib\.lake\build\lib\lean;D:\lair\nonGaussianityInWestgard\lean\.lake\build\lib\lean c:\Users\Angel\.elan\toolchains\leanprover--lean4---v4.37.1\bin\lean.exe D:\lair\nonGaussianityInWestgard\lean\Westgard\FiniteSample.lean -o D:\lair\nonGaussianityInWestgard\lean\.lake\build\lib\lean\Westgard\FiniteSample.olean -i D:\lair\nonGaussianityInWestgard\lean\.lake\build\lib\lean\Westgard\FiniteSample.ilean -c D:\lair\nonGaussianityInWestgard\lean\.lake\build\ir\Westgard\FiniteSample.c --setup D:\lair\nonGaussianityInWestgard\lean\.lake\build\ir\Westgard\FiniteSample.setup.json --json
+warning: Westgard/FiniteSample.lean:32:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+error: Westgard/FiniteSample.lean:39:8: Type mismatch: After simplification, term
+  hsum
+ has type
+  @MemLp Ω ℝ inst✝¹ SeminormedAddGroup.toESeminormedAddMonoid.toENorm
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace (X a + fun ω => ∑ i ∈ s, X i ω) 2 μ
+but is expected to have type
+  @MemLp Ω ℝ inst✝¹ SeminormedAddGroup.toESeminormedAddMonoid.toENorm
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace (fun ω => X a ω + ∑ i ∈ s, X i ω) 2 μ
+warning: Westgard/FiniteSample.lean:117:22: This simp argument is unused:
+  Finset.disjoint_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Sset, Tset]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Some required targets logged failures:
+- Westgard.FiniteSample
+error: build failed

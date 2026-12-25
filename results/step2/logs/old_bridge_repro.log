@@ -1,0 +1,5 @@
+Предупреждение:
+пакет 'PearsonDS' был собран под R версии 4.3.3 
+  object max_abs_difference identical         rng_kind
+1   rate                  0      TRUE Mersenne-Twister
+2  first                  0      TRUE Mersenne-Twister

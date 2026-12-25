@@ -1,0 +1,12 @@
+Предупреждение:
+пакет 'PearsonDS' был собран под R версии 4.3.3 
+batch rows: 640 max abs z_rate: 3.03885 max abs z_arl: 3.288693 
+   n distribution N  policy condition  rule   mean_b1  mean_b2 difference
+1 20       normal 1 Classic      null multi 0.0270370 0.028023 -0.0009860
+2 20       normal 1 Classic      null  1_3s 0.0078125 0.008277 -0.0004645
+  se_difference     z_rate  arl_b1  arl_b2 arl_difference arl_se_difference
+1  0.0013032546 -0.7565674 135.249 121.695         13.554          9.838908
+2  0.0005222371 -0.8894427 489.015 464.862         24.153         29.180948
+      z_arl
+1 1.3775920
+2 0.8276976

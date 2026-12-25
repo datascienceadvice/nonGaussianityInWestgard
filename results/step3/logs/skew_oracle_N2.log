@@ -1,0 +1,10 @@
+Предупреждение:
+пакет 'PearsonDS' был собран под R версии 4.3.3 
+done pearson_s1.0_k3.0 20 2 lambda 1.600146 feas TRUE 
+done pearson_s1.0_k3.0 30 2 lambda 1.475732 feas TRUE 
+done pearson_s1.0_k3.0 50 2 lambda NA feas FALSE 
+done pearson_s1.0_k3.0 100 2 lambda 1.624072 feas TRUE 
+done pearson_s0.5_k1.5 20 2 lambda 1.470947 feas TRUE 
+done pearson_s0.5_k1.5 30 2 lambda 1.374048 feas TRUE 
+done pearson_s0.5_k1.5 50 2 lambda 1.823853 feas TRUE 
+done pearson_s0.5_k1.5 100 2 lambda 1.327393 feas TRUE 

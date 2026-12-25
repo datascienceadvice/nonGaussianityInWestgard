@@ -1,0 +1,4 @@
+R: R version 4.3.1 (2023-06-16 ucrt)
+RNGkind: Mersenne-Twister / Inversion / Rejection
+Lean: Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+packages: PearsonDS=1.3.2; tolerance=3.0.0; robustbase=0.99-6; future=1.34.0; future.apply=1.11.3; abind=1.4-8; survival=3.7-0; jsonlite=2.0.0; ggplot2=4.0.3

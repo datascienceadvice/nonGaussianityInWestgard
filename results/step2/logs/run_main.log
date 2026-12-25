@@ -1,0 +1,40 @@
+Предупреждение:
+пакет 'PearsonDS' был собран под R версии 4.3.3 
+Selected 32 group(s); workers=2; B override=NA; M override=NA
+Предупреждения:
+1: пакет 'PearsonDS' был собран под R версии 4.3.3 
+2: пакет 'PearsonDS' был собран под R версии 4.3.3 
+                            group_id         status seconds elapsed_total_sec
+1              main_n20_normal_N1_b1 skipped_exists      NA           1279.98
+2              main_n20_normal_N2_b1 skipped_exists      NA           1279.98
+3   main_n20_pearson_s1.0_k3.0_N1_b1      completed   70.93           1279.98
+4   main_n20_pearson_s1.0_k3.0_N2_b1      completed   64.00           1279.98
+5              main_n30_normal_N1_b1      completed   29.73           1279.98
+6              main_n30_normal_N2_b1      completed   55.22           1279.98
+7   main_n30_pearson_s1.0_k3.0_N1_b1      completed   40.01           1279.98
+8   main_n30_pearson_s1.0_k3.0_N2_b1      completed  113.08           1279.98
+9              main_n50_normal_N1_b1      completed   71.15           1279.98
+10             main_n50_normal_N2_b1      completed  125.44           1279.98
+11  main_n50_pearson_s1.0_k3.0_N1_b1      completed   66.81           1279.98
+12  main_n50_pearson_s1.0_k3.0_N2_b1      completed  140.80           1279.98
+13            main_n100_normal_N1_b1      completed   58.52           1279.98
+14            main_n100_normal_N2_b1      completed  125.09           1279.98
+15 main_n100_pearson_s1.0_k3.0_N1_b1      completed  140.75           1279.98
+16 main_n100_pearson_s1.0_k3.0_N2_b1      completed  132.30           1279.98
+17             main_n20_normal_N1_b2 skipped_exists      NA           1279.98
+18             main_n20_normal_N2_b2      completed   89.27           1279.98
+19  main_n20_pearson_s1.0_k3.0_N1_b2      completed   37.15           1279.98
+20  main_n20_pearson_s1.0_k3.0_N2_b2      completed   58.85           1279.98
+21             main_n30_normal_N1_b2      completed   35.01           1279.98
+22             main_n30_normal_N2_b2      completed   65.64           1279.98
+23  main_n30_pearson_s1.0_k3.0_N1_b2      completed   64.27           1279.98
+24  main_n30_pearson_s1.0_k3.0_N2_b2      completed  143.19           1279.98
+25             main_n50_normal_N1_b2      completed   74.34           1279.98
+26             main_n50_normal_N2_b2      completed   96.61           1279.98
+27  main_n50_pearson_s1.0_k3.0_N1_b2      completed   89.93           1279.98
+28  main_n50_pearson_s1.0_k3.0_N2_b2      completed  122.77           1279.98
+29            main_n100_normal_N1_b2      completed   83.94           1279.98
+30            main_n100_normal_N2_b2      completed  170.96           1279.98
+31 main_n100_pearson_s1.0_k3.0_N1_b2      completed   79.34           1279.98
+32 main_n100_pearson_s1.0_k3.0_N2_b2      completed   64.72           1279.98
+done; total_sec: 1280 
