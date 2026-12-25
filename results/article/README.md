@@ -6,7 +6,7 @@
 
 - `data/` — общий снимок данных для рисунков и таблиц.
 - `figures/` — Figure 1–3 и Graphical Abstract (PDF + PNG).
-- `tables/imrad_tables.xlsx` — Table 1–4 на отдельных листах.
+- `tables/imrad_tables.xlsx` — Table 1–3 на отдельных листах.
 
 ## Общий слой данных
 
@@ -17,7 +17,7 @@
 | `figure1_lab_pfr.csv` | Figure 1A |
 | `estimator_audit.csv` | Figure 1B |
 | `rule_attribution_tol_scale_all.csv` | Figure 2 |
-| `p_ed_grid_B5000.csv` | Figure 3 и Table 4 |
+| `p_ed_grid_B5000.csv` | Figure 3 |
 | `union_recommended_B5000.csv` | Table 3 и Graphical Abstract |
 | `null_grid.csv`, `table1_thresholds.csv`, `qn_efficiency.csv` | Table 1 |
 | `decision_matrix_multi.csv` | Table 2 |
@@ -34,7 +34,10 @@ $py = 'C:\Users\Angel\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\
 & $r R\article_data.R
 & $r R\make_article_figures.R
 & $py scripts\make_article_tables_xlsx.py
+& $py article\build_print_docx.py
 ```
+
+Print-ready DOCX собирается из `article/imrad_v4_print.md` скриптом `article/build_print_docx.py` и встраивает рисунки из `figures/`.
 
 Порядок важен: `article_data.R` создаёт `data/`, затем рисунки и XLSX читают только этот общий слой. Для табличного экспорта нужен Python с `openpyxl`.
 

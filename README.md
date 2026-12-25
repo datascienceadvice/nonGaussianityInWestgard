@@ -176,7 +176,7 @@ $env:WG_STEP3_N = '2'; & $r R\step3_skew_bootstrap.R
 
 - `data/` — общий снимок данных для рисунков и таблиц; собран `R/article_data.R` из результатов этапов 1–3. Состав и источники — в `data/manifest.csv`.
 - `figures/` — Figure 1–3 и Graphical Abstract; собираются `R/make_article_figures.R` из `data/`.
-- `tables/imrad_tables.xlsx` — Table 1–4 на отдельных листах; собирается `scripts/make_article_tables_xlsx.py` из тех же `data/`.
+- `tables/imrad_tables.xlsx` — Table 1–3 на отдельных листах; собирается `scripts/make_article_tables_xlsx.py` из тех же `data/`.
 
 Полный порядок пересборки:
 
@@ -186,6 +186,7 @@ $py = 'C:\Users\Angel\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\
 & $r R\article_data.R
 & $r R\make_article_figures.R
 & $py scripts\make_article_tables_xlsx.py
+& $py article\build_print_docx.py   # DOCX из article/imrad_v4_print.md
 ```
 
 Для табличного экспорта нужен Python с `openpyxl`. Figure 2 в статье состоит только из панели атрибуции; Table 1 использует `Qn efficiency` для нормы вместо `E[σ̂/σ]`.

@@ -34,8 +34,8 @@ def pct(value: str | float, digits: int) -> str:
     return f"{100 * float(value):.{digits}f}"
 
 
-def pair_pct(left: str | float, right: str | float, digits: int = 1) -> str:
-    return f"{100 * float(left):.{digits}f} / {100 * float(right):.{digits}f}"
+def pct(value: str | float, digits: int) -> str:
+    return f"{100 * float(value):.{digits}f}"
 
 
 # ---------------------------------------------------------------------------
@@ -46,7 +46,6 @@ qn_eff = read_csv("qn_efficiency.csv")
 table1_k = read_csv("table1_thresholds.csv")
 dm = read_csv("decision_matrix_multi.csv")
 union = read_csv("union_recommended_B5000.csv")
-ped = read_csv("p_ed_grid_B5000.csv")
 
 # ---------------------------------------------------------------------------
 # Table 1
@@ -180,43 +179,6 @@ for row in union_sorted:
             "Yes" if row["ci_ok"].upper() == "TRUE" else "No",
         ]
     )
-
-# ---------------------------------------------------------------------------
-# Table 4
-# ---------------------------------------------------------------------------
-def get_ped(n: int, N: int, condition: str) -> dict[str, str]:
-    return require_one(
-        [
-            row
-            for row in ped
-            if row["n"] == str(n)
-            and row["N"] == str(N)
-            and row["condition"] == condition
-        ],
-        f"Table 4 n={n} N={N} {condition}",
-    )
-
-
-t4_rows: list[list[object]] = []
-for N in (1, 2):
-    for n in (20, 30, 50, 100):
-        se4 = get_ped(n, N, "SE4")
-        se5 = get_ped(n, N, "SE5")
-        re15 = get_ped(n, N, "RE1.5")
-        re20 = get_ped(n, N, "RE2.0")
-        t4_rows.append(
-            [
-                n,
-                N,
-                pair_pct(se4["P_ed_mean"], se4["P_ed_q05"]),
-                float(se4["ARL1_median_km"]),
-                pair_pct(se5["P_ed_mean"], se5["P_ed_q05"]),
-                float(se5["ARL1_median_km"]),
-                100 * float(re15["P_ed_mean"]),
-                pair_pct(re20["P_ed_mean"], re20["P_ed_q05"]),
-                float(re20["ARL1_median_km"]),
-            ]
-        )
 
 # ---------------------------------------------------------------------------
 # Workbook
@@ -374,14 +336,14 @@ write_sheet(
 write_sheet(
     wb,
     "Table 2",
-    "Table 2. Failure of single-rule tolerance calibration (Tol_only3, Tol_scale_all) on the classical multi-rule under normality (N = 1 and N = 2)",
+    "Table 2. Failure of single-rule tolerance calibration and proportional scaling of all threshold limits on the classical multi-rule under normality (N = 1 and N = 2)",
     [
         "n",
         "N",
-        "Classic mean / q0.95 (%)",
-        "Tol_only3 mean / q0.95 (%)",
-        "Tol_scale_all mean / q0.95 (%)",
-        "Labs >1% (Tol_scale_all, %)",
+        "Classical: mean / q0.95 (%)",
+        "Tolerance-calibrated 1_3s only: mean / q0.95 (%)",
+        "All thresholds scaled: mean / q0.95 (%)",
+        "Labs >1% (all thresholds scaled, %)",
     ],
     t2_rows,
     [7, 7, 27, 27, 29, 28],
@@ -418,38 +380,6 @@ write_sheet(
         (r, 6): "0.000000" for r in range(4, 12)
     } | {
         (r, 7): "0.00" for r in range(4, 12)
-    },
-)
-
-# Table 4
-write_sheet(
-    wb,
-    "Table 4",
-    "Table 4. Error-detection performance (P_ed and ARL_1) of the strict union-calibrated multi-rule protocol (B = 5,000, M = 2,000)",
-    [
-        "n",
-        "N",
-        "4σ P_ed mean / p05 (%)",
-        "4σ med ARL_1",
-        "5σ P_ed mean / p05 (%)",
-        "5σ med ARL_1",
-        "ΔRE=1.5 mean P_ed (%)",
-        "ΔRE=2.0 mean / p05 P_ed (%)",
-        "ΔRE=2.0 med ARL_1",
-    ],
-    t4_rows,
-    [7, 7, 27, 18, 27, 18, 21, 30, 19],
-    header_height=58,
-    landscape=True,
-    center_columns={1, 2},
-    number_formats={
-        (r, 4): "0" for r in range(4, 12)
-    } | {
-        (r, 6): "0" for r in range(4, 12)
-    } | {
-        (r, 7): "0.0" for r in range(4, 12)
-    } | {
-        (r, 9): "0" for r in range(4, 12)
     },
 )
 

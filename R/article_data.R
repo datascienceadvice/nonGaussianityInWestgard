@@ -96,7 +96,7 @@ write_snapshot(
   "results/step3/tables/p_ed_grid_B5000.csv",
   "p_ed_grid_B5000.csv",
   read_source("results/step3/tables/p_ed_grid_B5000.csv"),
-  "Final detection grid (Figure 3 and Table 4)"
+  "Final detection grid (Figure 3)"
 )
 
 # Aggregated stage 2 null rows needed by the graphical abstract.
